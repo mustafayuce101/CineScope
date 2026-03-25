@@ -1,0 +1,379 @@
+{
+  "name": "CineScopeSeed",
+  "displayName": "CineScope Seed Data",
+  "description": "Seeds streaming providers and sample movie/series titles for CineScope.",
+  "author": "CineScope Team",
+  "website": "https://cinescope.app",
+  "version": "1.0.0",
+  "issetuprecipe": false,
+  "categories": ["default"],
+  "tags": ["cinescope"],
+  "variables": {
+    "netflixId": "[js:uuid()]",
+    "disneyPlusId": "[js:uuid()]",
+    "amazonPrimeId": "[js:uuid()]",
+    "appleTvPlusId": "[js:uuid()]",
+    "bluTvId": "[js:uuid()]",
+    "mubiId": "[js:uuid()]"
+  },
+  "steps": [
+    {
+      "name": "content",
+      "data": [
+        {
+          "ContentItemId": "[js:variables('netflixId')]",
+          "ContentType": "StreamingProvider",
+          "DisplayText": "Netflix",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "Netflix" },
+          "StreamingProviderPart": {
+            "Slug": "netflix",
+            "LogoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg",
+            "WebsiteUrl": "https://www.netflix.com"
+          }
+        },
+        {
+          "ContentItemId": "[js:variables('disneyPlusId')]",
+          "ContentType": "StreamingProvider",
+          "DisplayText": "Disney+",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "Disney+" },
+          "StreamingProviderPart": {
+            "Slug": "disneyplus",
+            "LogoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg",
+            "WebsiteUrl": "https://www.disneyplus.com"
+          }
+        },
+        {
+          "ContentItemId": "[js:variables('amazonPrimeId')]",
+          "ContentType": "StreamingProvider",
+          "DisplayText": "Amazon Prime Video",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "Amazon Prime Video" },
+          "StreamingProviderPart": {
+            "Slug": "amazon-prime-video",
+            "LogoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg",
+            "WebsiteUrl": "https://www.primevideo.com"
+          }
+        },
+        {
+          "ContentItemId": "[js:variables('appleTvPlusId')]",
+          "ContentType": "StreamingProvider",
+          "DisplayText": "Apple TV+",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "Apple TV+" },
+          "StreamingProviderPart": {
+            "Slug": "apple-tv-plus",
+            "LogoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Apple_TV_Plus_Logo.svg",
+            "WebsiteUrl": "https://tv.apple.com"
+          }
+        },
+        {
+          "ContentItemId": "[js:variables('bluTvId')]",
+          "ContentType": "StreamingProvider",
+          "DisplayText": "BluTV",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "BluTV" },
+          "StreamingProviderPart": {
+            "Slug": "blutv",
+            "LogoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/BluTV_logo.svg",
+            "WebsiteUrl": "https://www.blutv.com"
+          }
+        },
+        {
+          "ContentItemId": "[js:variables('mubiId')]",
+          "ContentType": "StreamingProvider",
+          "DisplayText": "MUBI",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "MUBI" },
+          "StreamingProviderPart": {
+            "Slug": "mubi",
+            "LogoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/MUBI_2020.svg",
+            "WebsiteUrl": "https://mubi.com"
+          }
+        },
+        {
+          "ContentItemId": "[js:uuid()]",
+          "ContentType": "Movie",
+          "DisplayText": "Inception",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "Inception" },
+          "MoviePart": {
+            "OriginalTitle": "Inception",
+            "ReleaseYear": 2010,
+            "Runtime": 148,
+            "Rating": 8.8,
+            "TitleType": "Movie",
+            "Overview": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.",
+            "PosterUrl": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+            "BackdropUrl": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+            "Directors": ["Christopher Nolan"],
+            "Creators": [],
+            "Cast": [
+              {"Name": "Leonardo DiCaprio", "Character": "Dom Cobb", "PhotoUrl": ""},
+              {"Name": "Joseph Gordon-Levitt", "Character": "Arthur", "PhotoUrl": ""},
+              {"Name": "Tom Hardy", "Character": "Eames", "PhotoUrl": ""}
+            ],
+            "Genres": [
+              {"ContentItemId": "genre-action", "Name": "Action", "Slug": "action"},
+              {"ContentItemId": "genre-scifi", "Name": "Sci-Fi", "Slug": "sci-fi"}
+            ]
+          },
+          "TrailerPart": {
+            "Trailers": [
+              {"Title": "Official Trailer", "Url": "https://www.youtube.com/watch?v=YoHD9XEInc0", "ThumbnailUrl": "", "Type": "Trailer"}
+            ]
+          },
+          "StreamingAvailabilityPart": {
+            "Availability": [
+              {"ProviderContentItemId": "[js:variables('netflixId')]", "WatchUrl": "https://www.netflix.com/title/70131314"},
+              {"ProviderContentItemId": "[js:variables('amazonPrimeId')]", "WatchUrl": "https://www.amazon.com/dp/B004LWZWHO"}
+            ]
+          }
+        },
+        {
+          "ContentItemId": "[js:uuid()]",
+          "ContentType": "Movie",
+          "DisplayText": "The Dark Knight",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "The Dark Knight" },
+          "MoviePart": {
+            "OriginalTitle": "The Dark Knight",
+            "ReleaseYear": 2008,
+            "Runtime": 152,
+            "Rating": 9.0,
+            "TitleType": "Movie",
+            "Overview": "When the menace known as the Joker wreaks havoc on Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+            "PosterUrl": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911BTUgMe1nEJfL.jpg",
+            "BackdropUrl": "https://image.tmdb.org/t/p/w1280/nMKdUUepR0i5zn0y1T4CsSB5ez.jpg",
+            "Directors": ["Christopher Nolan"],
+            "Creators": [],
+            "Cast": [
+              {"Name": "Christian Bale", "Character": "Bruce Wayne / Batman", "PhotoUrl": ""},
+              {"Name": "Heath Ledger", "Character": "The Joker", "PhotoUrl": ""}
+            ],
+            "Genres": [
+              {"ContentItemId": "genre-action", "Name": "Action", "Slug": "action"},
+              {"ContentItemId": "genre-crime", "Name": "Crime", "Slug": "crime"},
+              {"ContentItemId": "genre-drama", "Name": "Drama", "Slug": "drama"}
+            ]
+          },
+          "TrailerPart": {
+            "Trailers": [
+              {"Title": "Official Trailer", "Url": "https://www.youtube.com/watch?v=EXeTwQWrcwY", "ThumbnailUrl": "", "Type": "Trailer"}
+            ]
+          },
+          "StreamingAvailabilityPart": {
+            "Availability": [
+              {"ProviderContentItemId": "[js:variables('netflixId')]", "WatchUrl": "https://www.netflix.com/title/70079583"}
+            ]
+          }
+        },
+        {
+          "ContentItemId": "[js:uuid()]",
+          "ContentType": "Movie",
+          "DisplayText": "Interstellar",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "Interstellar" },
+          "MoviePart": {
+            "OriginalTitle": "Interstellar",
+            "ReleaseYear": 2014,
+            "Runtime": 169,
+            "Rating": 8.7,
+            "TitleType": "Movie",
+            "Overview": "When Earth becomes uninhabitable, a farmer and ex-NASA pilot is tasked to pilot a spacecraft to find a new planet for humans.",
+            "PosterUrl": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+            "BackdropUrl": "https://image.tmdb.org/t/p/w1280/xJHokMbljvjADYdit5fK1DVfjko.jpg",
+            "Directors": ["Christopher Nolan"],
+            "Creators": [],
+            "Cast": [
+              {"Name": "Matthew McConaughey", "Character": "Joseph Cooper", "PhotoUrl": ""},
+              {"Name": "Anne Hathaway", "Character": "Dr. Amelia Brand", "PhotoUrl": ""}
+            ],
+            "Genres": [
+              {"ContentItemId": "genre-scifi", "Name": "Sci-Fi", "Slug": "sci-fi"},
+              {"ContentItemId": "genre-drama", "Name": "Drama", "Slug": "drama"}
+            ]
+          },
+          "TrailerPart": {
+            "Trailers": [
+              {"Title": "Official Trailer", "Url": "https://www.youtube.com/watch?v=zSWdZVtXT7E", "ThumbnailUrl": "", "Type": "Trailer"}
+            ]
+          },
+          "StreamingAvailabilityPart": {
+            "Availability": [
+              {"ProviderContentItemId": "[js:variables('amazonPrimeId')]", "WatchUrl": "https://www.amazon.com/dp/B00TU9UFTS"},
+              {"ProviderContentItemId": "[js:variables('appleTvPlusId')]", "WatchUrl": "https://tv.apple.com/movie/interstellar"}
+            ]
+          }
+        },
+        {
+          "ContentItemId": "[js:uuid()]",
+          "ContentType": "Movie",
+          "DisplayText": "Parasite",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "Parasite" },
+          "MoviePart": {
+            "OriginalTitle": "기생충",
+            "ReleaseYear": 2019,
+            "Runtime": 132,
+            "Rating": 8.5,
+            "TitleType": "Movie",
+            "Overview": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy Parks for their livelihood until they get entangled in an unexpected incident.",
+            "PosterUrl": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+            "BackdropUrl": "https://image.tmdb.org/t/p/w1280/TU9NIjwzjoKPwQHoHshkFcQUCG.jpg",
+            "Directors": ["Bong Joon-ho"],
+            "Creators": [],
+            "Cast": [
+              {"Name": "Song Kang-ho", "Character": "Ki-taek", "PhotoUrl": ""},
+              {"Name": "Choi Woo-shik", "Character": "Ki-woo", "PhotoUrl": ""}
+            ],
+            "Genres": [
+              {"ContentItemId": "genre-drama", "Name": "Drama", "Slug": "drama"},
+              {"ContentItemId": "genre-thriller", "Name": "Thriller", "Slug": "thriller"}
+            ]
+          },
+          "TrailerPart": {
+            "Trailers": [
+              {"Title": "Official Trailer", "Url": "https://www.youtube.com/watch?v=5xH0HfJHsaY", "ThumbnailUrl": "", "Type": "Trailer"}
+            ]
+          },
+          "StreamingAvailabilityPart": {
+            "Availability": [
+              {"ProviderContentItemId": "[js:variables('mubiId')]", "WatchUrl": "https://mubi.com/films/parasite"}
+            ]
+          }
+        },
+        {
+          "ContentItemId": "[js:uuid()]",
+          "ContentType": "Series",
+          "DisplayText": "Breaking Bad",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "Breaking Bad" },
+          "MoviePart": {
+            "OriginalTitle": "Breaking Bad",
+            "ReleaseYear": 2008,
+            "NumberOfSeasons": 5,
+            "NumberOfEpisodes": 62,
+            "Rating": 9.5,
+            "TitleType": "Series",
+            "Overview": "A chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine with a former student.",
+            "PosterUrl": "https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg",
+            "BackdropUrl": "https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+            "Directors": [],
+            "Creators": ["Vince Gilligan"],
+            "Cast": [
+              {"Name": "Bryan Cranston", "Character": "Walter White", "PhotoUrl": ""},
+              {"Name": "Aaron Paul", "Character": "Jesse Pinkman", "PhotoUrl": ""}
+            ],
+            "Genres": [
+              {"ContentItemId": "genre-crime", "Name": "Crime", "Slug": "crime"},
+              {"ContentItemId": "genre-drama", "Name": "Drama", "Slug": "drama"},
+              {"ContentItemId": "genre-thriller", "Name": "Thriller", "Slug": "thriller"}
+            ]
+          },
+          "TrailerPart": {
+            "Trailers": [
+              {"Title": "Official Trailer", "Url": "https://www.youtube.com/watch?v=HhesaQXLuRY", "ThumbnailUrl": "", "Type": "Trailer"}
+            ]
+          },
+          "StreamingAvailabilityPart": {
+            "Availability": [
+              {"ProviderContentItemId": "[js:variables('netflixId')]", "WatchUrl": "https://www.netflix.com/title/70143836"}
+            ]
+          }
+        },
+        {
+          "ContentItemId": "[js:uuid()]",
+          "ContentType": "Series",
+          "DisplayText": "Severance",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "Severance" },
+          "MoviePart": {
+            "OriginalTitle": "Severance",
+            "ReleaseYear": 2022,
+            "NumberOfSeasons": 2,
+            "NumberOfEpisodes": 19,
+            "Rating": 8.7,
+            "TitleType": "Series",
+            "Overview": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives.",
+            "PosterUrl": "https://image.tmdb.org/t/p/w500/pBp2i88g3I5MdA5JLQkRjcRU2On.jpg",
+            "BackdropUrl": "https://image.tmdb.org/t/p/w1280/7OcRrcfGwVEqnQ0LOHR0P2k5kSg.jpg",
+            "Directors": [],
+            "Creators": ["Dan Erickson"],
+            "Cast": [
+              {"Name": "Adam Scott", "Character": "Mark Scout", "PhotoUrl": ""},
+              {"Name": "Britt Lower", "Character": "Helly Riggs", "PhotoUrl": ""}
+            ],
+            "Genres": [
+              {"ContentItemId": "genre-scifi", "Name": "Sci-Fi", "Slug": "sci-fi"},
+              {"ContentItemId": "genre-drama", "Name": "Drama", "Slug": "drama"},
+              {"ContentItemId": "genre-thriller", "Name": "Thriller", "Slug": "thriller"}
+            ]
+          },
+          "TrailerPart": {
+            "Trailers": [
+              {"Title": "Official Trailer", "Url": "https://www.youtube.com/watch?v=xEQP4VVuyrY", "ThumbnailUrl": "", "Type": "Trailer"}
+            ]
+          },
+          "StreamingAvailabilityPart": {
+            "Availability": [
+              {"ProviderContentItemId": "[js:variables('appleTvPlusId')]", "WatchUrl": "https://tv.apple.com/show/severance"}
+            ]
+          }
+        },
+        {
+          "ContentItemId": "[js:uuid()]",
+          "ContentType": "Series",
+          "DisplayText": "Shogun",
+          "Latest": true,
+          "Published": true,
+          "TitlePart": { "Title": "Shogun" },
+          "MoviePart": {
+            "OriginalTitle": "将軍",
+            "ReleaseYear": 2024,
+            "NumberOfSeasons": 1,
+            "NumberOfEpisodes": 10,
+            "Rating": 8.7,
+            "TitleType": "Series",
+            "Overview": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life.",
+            "PosterUrl": "https://image.tmdb.org/t/p/w500/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg",
+            "BackdropUrl": "https://image.tmdb.org/t/p/w1280/xi2xwVGGRHxiNr6cgh0VWt1M0hF.jpg",
+            "Directors": [],
+            "Creators": ["Rachel Kondo", "Justin Marks"],
+            "Cast": [
+              {"Name": "Hiroyuki Sanada", "Character": "Lord Yoshii Toranaga", "PhotoUrl": ""},
+              {"Name": "Anna Sawai", "Character": "Lady Mariko", "PhotoUrl": ""}
+            ],
+            "Genres": [
+              {"ContentItemId": "genre-drama", "Name": "Drama", "Slug": "drama"},
+              {"ContentItemId": "genre-history", "Name": "History", "Slug": "history"}
+            ]
+          },
+          "TrailerPart": {
+            "Trailers": [
+              {"Title": "Official Trailer", "Url": "https://www.youtube.com/watch?v=nRuP5v42ric", "ThumbnailUrl": "", "Type": "Trailer"}
+            ]
+          },
+          "StreamingAvailabilityPart": {
+            "Availability": [
+              {"ProviderContentItemId": "[js:variables('disneyPlusId')]", "WatchUrl": "https://www.disneyplus.com/series/shogun"}
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

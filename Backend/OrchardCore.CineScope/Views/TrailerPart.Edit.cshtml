@@ -1,0 +1,7 @@
+@model OrchardCore.CineScope.ViewModels.TrailerPartViewModel
+
+<div class="mb-3">
+    <label asp-for="TrailersJson" class="form-label">Trailers (JSON array)</label>
+    <textarea asp-for="TrailersJson" class="form-control" rows="4" placeholder='[{"Title":"Official Trailer","Url":"https://youtube.com/...","ThumbnailUrl":"","Type":"Trailer"}]'></textarea>
+    <span class="hint">Enter trailers as a JSON array. Each entry needs Title, Url, ThumbnailUrl, and Type.</span>
+</div>

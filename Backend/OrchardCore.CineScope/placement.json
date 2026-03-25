@@ -1,0 +1,22 @@
+{
+  "MoviePart_Edit": [
+    {
+      "place": "Content:1"
+    }
+  ],
+  "TrailerPart_Edit": [
+    {
+      "place": "Content:2"
+    }
+  ],
+  "StreamingAvailabilityPart_Edit": [
+    {
+      "place": "Content:3"
+    }
+  ],
+  "StreamingProviderPart_Edit": [
+    {
+      "place": "Content:1"
+    }
+  ]
+}

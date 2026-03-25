@@ -1,0 +1,7 @@
+@model OrchardCore.CineScope.ViewModels.StreamingAvailabilityPartViewModel
+
+<div class="mb-3">
+    <label asp-for="AvailabilityJson" class="form-label">Streaming Availability (JSON array)</label>
+    <textarea asp-for="AvailabilityJson" class="form-control" rows="4" placeholder='[{"ProviderContentItemId":"...","WatchUrl":"https://...","AvailableFrom":null,"AvailableUntil":null}]'></textarea>
+    <span class="hint">Enter availability entries as a JSON array. ProviderContentItemId should reference a StreamingProvider content item.</span>
+</div>

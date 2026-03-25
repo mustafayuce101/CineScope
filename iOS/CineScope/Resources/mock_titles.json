@@ -1,0 +1,672 @@
+{
+  "titles": [
+    {
+      "contentItemId": "movie-inception-001",
+      "contentType": "Movie",
+      "displayText": "Inception",
+      "moviePart": {
+        "originalTitle": "Inception",
+        "releaseYear": 2010,
+        "runtime": 148,
+        "numberOfSeasons": null,
+        "numberOfEpisodes": null,
+        "rating": 8.8,
+        "overview": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+        "directors": ["Christopher Nolan"],
+        "creators": null,
+        "cast": [
+          {"name": "Leonardo DiCaprio", "character": "Dom Cobb", "photoUrl": "https://image.tmdb.org/t/p/w185/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"},
+          {"name": "Joseph Gordon-Levitt", "character": "Arthur", "photoUrl": "https://image.tmdb.org/t/p/w185/zSuXCR6xCKIgo9VEi4OUVTMFBGQ.jpg"},
+          {"name": "Elliot Page", "character": "Ariadne", "photoUrl": null},
+          {"name": "Tom Hardy", "character": "Eames", "photoUrl": "https://image.tmdb.org/t/p/w185/d81K0RH8UX7tZj49tZaQhZ9ewH.jpg"},
+          {"name": "Ken Watanabe", "character": "Saito", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-action", "name": "Action", "slug": "action"},
+          {"contentItemId": "genre-scifi", "name": "Sci-Fi", "slug": "sci-fi"},
+          {"contentItemId": "genre-thriller", "name": "Thriller", "slug": "thriller"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=YoHD9XEInc0", "thumbnailUrl": null, "type": "Trailer"},
+          {"title": "Behind the Scenes", "url": "https://www.youtube.com/watch?v=66TazYuFRR8", "thumbnailUrl": null, "type": "Featurette"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-netflix", "name": "Netflix", "slug": "netflix", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"}, "watchUrl": "https://www.netflix.com/title/70131314", "availableFrom": null, "availableUntil": null},
+          {"provider": {"contentItemId": "provider-amazon", "name": "Amazon Prime Video", "slug": "amazon-prime-video", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg"}, "watchUrl": "https://www.amazon.com/dp/B004LWZWHO", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "movie-parasite-002",
+      "contentType": "Movie",
+      "displayText": "Parasite",
+      "moviePart": {
+        "originalTitle": "기생충",
+        "releaseYear": 2019,
+        "runtime": 132,
+        "numberOfSeasons": null,
+        "numberOfEpisodes": null,
+        "rating": 8.5,
+        "overview": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/TU9NIjwzjoKPwQHoHshkFcQUCG.jpg",
+        "directors": ["Bong Joon-ho"],
+        "creators": null,
+        "cast": [
+          {"name": "Song Kang-ho", "character": "Ki-taek", "photoUrl": null},
+          {"name": "Lee Sun-kyun", "character": "Park Dong-ik", "photoUrl": null},
+          {"name": "Cho Yeo-jeong", "character": "Yeon-kyo", "photoUrl": null},
+          {"name": "Choi Woo-shik", "character": "Ki-woo", "photoUrl": null},
+          {"name": "Park So-dam", "character": "Ki-jung", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"},
+          {"contentItemId": "genre-thriller", "name": "Thriller", "slug": "thriller"},
+          {"contentItemId": "genre-comedy", "name": "Comedy", "slug": "comedy"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=5xH0HfJHsaY", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-mubi", "name": "MUBI", "slug": "mubi", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/MUBI_2020.svg"}, "watchUrl": "https://mubi.com/films/parasite", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "movie-interstellar-003",
+      "contentType": "Movie",
+      "displayText": "Interstellar",
+      "moviePart": {
+        "originalTitle": "Interstellar",
+        "releaseYear": 2014,
+        "runtime": 169,
+        "numberOfSeasons": null,
+        "numberOfEpisodes": null,
+        "rating": 8.7,
+        "overview": "When Earth becomes uninhabitable in the future, a farmer and ex-NASA pilot, Joseph Cooper, is tasked to pilot a spacecraft, along with a team of researchers, to find a new planet for humans.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/xJHokMbljvjADYdit5fK1DVfjko.jpg",
+        "directors": ["Christopher Nolan"],
+        "creators": null,
+        "cast": [
+          {"name": "Matthew McConaughey", "character": "Joseph Cooper", "photoUrl": "https://image.tmdb.org/t/p/w185/sY2mwpafMA0Kg3MjxjPFaAHbcKo.jpg"},
+          {"name": "Anne Hathaway", "character": "Dr. Amelia Brand", "photoUrl": null},
+          {"name": "Jessica Chastain", "character": "Murphy Cooper", "photoUrl": null},
+          {"name": "Michael Caine", "character": "Professor Brand", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-scifi", "name": "Sci-Fi", "slug": "sci-fi"},
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"},
+          {"contentItemId": "genre-adventure", "name": "Adventure", "slug": "adventure"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=zSWdZVtXT7E", "thumbnailUrl": null, "type": "Trailer"},
+          {"title": "IMAX Trailer", "url": "https://www.youtube.com/watch?v=2LqzF5WauAw", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-amazon", "name": "Amazon Prime Video", "slug": "amazon-prime-video", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg"}, "watchUrl": "https://www.amazon.com/dp/B00TU9UFTS", "availableFrom": null, "availableUntil": null},
+          {"provider": {"contentItemId": "provider-apple", "name": "Apple TV+", "slug": "apple-tv-plus", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Apple_TV_Plus_Logo.svg"}, "watchUrl": "https://tv.apple.com/movie/interstellar", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "movie-darknight-004",
+      "contentType": "Movie",
+      "displayText": "The Dark Knight",
+      "moviePart": {
+        "originalTitle": "The Dark Knight",
+        "releaseYear": 2008,
+        "runtime": 152,
+        "numberOfSeasons": null,
+        "numberOfEpisodes": null,
+        "rating": 9.0,
+        "overview": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911BTUgMe1nEJfL.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/nMKdUUepR0i5zn0y1T4CsSB5ez.jpg",
+        "directors": ["Christopher Nolan"],
+        "creators": null,
+        "cast": [
+          {"name": "Christian Bale", "character": "Bruce Wayne / Batman", "photoUrl": null},
+          {"name": "Heath Ledger", "character": "The Joker", "photoUrl": null},
+          {"name": "Aaron Eckhart", "character": "Harvey Dent", "photoUrl": null},
+          {"name": "Gary Oldman", "character": "Commissioner Gordon", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-action", "name": "Action", "slug": "action"},
+          {"contentItemId": "genre-crime", "name": "Crime", "slug": "crime"},
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=EXeTwQWrcwY", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-netflix", "name": "Netflix", "slug": "netflix", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"}, "watchUrl": "https://www.netflix.com/title/70079583", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "movie-dune2-005",
+      "contentType": "Movie",
+      "displayText": "Dune: Part Two",
+      "moviePart": {
+        "originalTitle": "Dune: Part Two",
+        "releaseYear": 2024,
+        "runtime": 166,
+        "numberOfSeasons": null,
+        "numberOfEpisodes": null,
+        "rating": 8.5,
+        "overview": "Paul Atreides unites with Chani and the Fremen while on a warpath of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, he endeavors to prevent a terrible future only he can foresee.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+        "directors": ["Denis Villeneuve"],
+        "creators": null,
+        "cast": [
+          {"name": "Timothée Chalamet", "character": "Paul Atreides", "photoUrl": null},
+          {"name": "Zendaya", "character": "Chani", "photoUrl": null},
+          {"name": "Austin Butler", "character": "Feyd-Rautha", "photoUrl": null},
+          {"name": "Florence Pugh", "character": "Princess Irulan", "photoUrl": null},
+          {"name": "Javier Bardem", "character": "Stilgar", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-scifi", "name": "Sci-Fi", "slug": "sci-fi"},
+          {"contentItemId": "genre-adventure", "name": "Adventure", "slug": "adventure"},
+          {"contentItemId": "genre-action", "name": "Action", "slug": "action"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=Way9Dexny3w", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-amazon", "name": "Amazon Prime Video", "slug": "amazon-prime-video", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg"}, "watchUrl": "https://www.amazon.com/dp/B0CWPV8R6S", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "movie-everything-006",
+      "contentType": "Movie",
+      "displayText": "Everything Everywhere All at Once",
+      "moviePart": {
+        "originalTitle": "Everything Everywhere All at Once",
+        "releaseYear": 2022,
+        "runtime": 139,
+        "numberOfSeasons": null,
+        "numberOfEpisodes": null,
+        "rating": 8.0,
+        "overview": "An aging Chinese immigrant is swept up in an insane adventure, where she alone can save the world by exploring other universes connecting with the lives she could have led.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/w3LxiVYdWWRvEVdn5RYq6jIqkb1.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/fWgDz2MfTqhMO1yQlBbB3iq4b24.jpg",
+        "directors": ["Daniel Kwan", "Daniel Scheinert"],
+        "creators": null,
+        "cast": [
+          {"name": "Michelle Yeoh", "character": "Evelyn Wang", "photoUrl": null},
+          {"name": "Ke Huy Quan", "character": "Waymond Wang", "photoUrl": null},
+          {"name": "Stephanie Hsu", "character": "Joy Wang", "photoUrl": null},
+          {"name": "Jamie Lee Curtis", "character": "Deirdre Beaubeirdre", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-scifi", "name": "Sci-Fi", "slug": "sci-fi"},
+          {"contentItemId": "genre-action", "name": "Action", "slug": "action"},
+          {"contentItemId": "genre-comedy", "name": "Comedy", "slug": "comedy"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=wxN1T1qdQ1I", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-netflix", "name": "Netflix", "slug": "netflix", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"}, "watchUrl": "https://www.netflix.com/title/81510203", "availableFrom": null, "availableUntil": null},
+          {"provider": {"contentItemId": "provider-amazon", "name": "Amazon Prime Video", "slug": "amazon-prime-video", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg"}, "watchUrl": "https://www.amazon.com/dp/B09VG12DB2", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "movie-godfather-007",
+      "contentType": "Movie",
+      "displayText": "The Godfather",
+      "moviePart": {
+        "originalTitle": "The Godfather",
+        "releaseYear": 1972,
+        "runtime": 175,
+        "numberOfSeasons": null,
+        "numberOfEpisodes": null,
+        "rating": 9.2,
+        "overview": "The aging patriarch of an organized crime dynasty in postwar New York City transfers control of his clandestine empire to his reluctant youngest son.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/tmU7GeKVybMWFButWEGl2M4GeiP.jpg",
+        "directors": ["Francis Ford Coppola"],
+        "creators": null,
+        "cast": [
+          {"name": "Marlon Brando", "character": "Don Vito Corleone", "photoUrl": null},
+          {"name": "Al Pacino", "character": "Michael Corleone", "photoUrl": null},
+          {"name": "James Caan", "character": "Sonny Corleone", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-crime", "name": "Crime", "slug": "crime"},
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=UaVTIH8mujA", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-amazon", "name": "Amazon Prime Video", "slug": "amazon-prime-video", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg"}, "watchUrl": "https://www.amazon.com/dp/B001GJ3NY8", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "series-breakingbad-008",
+      "contentType": "Series",
+      "displayText": "Breaking Bad",
+      "moviePart": {
+        "originalTitle": "Breaking Bad",
+        "releaseYear": 2008,
+        "runtime": null,
+        "numberOfSeasons": 5,
+        "numberOfEpisodes": 62,
+        "rating": 9.5,
+        "overview": "A chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine with a former student in order to secure his family's future.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+        "directors": [],
+        "creators": ["Vince Gilligan"],
+        "cast": [
+          {"name": "Bryan Cranston", "character": "Walter White", "photoUrl": "https://image.tmdb.org/t/p/w185/7Jahy5LZX2Fo8fGJltMreAI49Bc.jpg"},
+          {"name": "Aaron Paul", "character": "Jesse Pinkman", "photoUrl": null},
+          {"name": "Anna Gunn", "character": "Skyler White", "photoUrl": null},
+          {"name": "Dean Norris", "character": "Hank Schrader", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-crime", "name": "Crime", "slug": "crime"},
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"},
+          {"contentItemId": "genre-thriller", "name": "Thriller", "slug": "thriller"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=HhesaQXLuRY", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-netflix", "name": "Netflix", "slug": "netflix", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"}, "watchUrl": "https://www.netflix.com/title/70143836", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "series-stranger-009",
+      "contentType": "Series",
+      "displayText": "Stranger Things",
+      "moviePart": {
+        "originalTitle": "Stranger Things",
+        "releaseYear": 2016,
+        "runtime": null,
+        "numberOfSeasons": 4,
+        "numberOfEpisodes": 34,
+        "rating": 8.7,
+        "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces and one strange little girl.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/56v2KjBlYj4sMCnmp0BSell4kzU.jpg",
+        "directors": [],
+        "creators": ["The Duffer Brothers"],
+        "cast": [
+          {"name": "Millie Bobby Brown", "character": "Eleven", "photoUrl": null},
+          {"name": "Finn Wolfhard", "character": "Mike Wheeler", "photoUrl": null},
+          {"name": "Winona Ryder", "character": "Joyce Byers", "photoUrl": null},
+          {"name": "David Harbour", "character": "Jim Hopper", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-scifi", "name": "Sci-Fi", "slug": "sci-fi"},
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"},
+          {"contentItemId": "genre-horror", "name": "Horror", "slug": "horror"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Season 1 Trailer", "url": "https://www.youtube.com/watch?v=b9EkMc79ZSU", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-netflix", "name": "Netflix", "slug": "netflix", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"}, "watchUrl": "https://www.netflix.com/title/80057281", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "series-succession-010",
+      "contentType": "Series",
+      "displayText": "Succession",
+      "moviePart": {
+        "originalTitle": "Succession",
+        "releaseYear": 2018,
+        "runtime": null,
+        "numberOfSeasons": 4,
+        "numberOfEpisodes": 39,
+        "rating": 8.8,
+        "overview": "The Roy family is known for controlling the biggest media and entertainment company in the world. However, their world changes when their father steps down from the company.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/7HW47XbkNQ5fiwQFYGWdw9gs144.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/wDAFHIS5hAauLLHEJKwbTEHDVP9.jpg",
+        "directors": [],
+        "creators": ["Jesse Armstrong"],
+        "cast": [
+          {"name": "Jeremy Strong", "character": "Kendall Roy", "photoUrl": null},
+          {"name": "Sarah Snook", "character": "Siobhan Roy", "photoUrl": null},
+          {"name": "Kieran Culkin", "character": "Roman Roy", "photoUrl": null},
+          {"name": "Brian Cox", "character": "Logan Roy", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"},
+          {"contentItemId": "genre-comedy", "name": "Comedy", "slug": "comedy"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=OzYxJV_rmE8", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-blutv", "name": "BluTV", "slug": "blutv", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/BluTV_logo.svg"}, "watchUrl": "https://www.blutv.com/dizi/succession", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "series-lastofus-011",
+      "contentType": "Series",
+      "displayText": "The Last of Us",
+      "moviePart": {
+        "originalTitle": "The Last of Us",
+        "releaseYear": 2023,
+        "runtime": null,
+        "numberOfSeasons": 2,
+        "numberOfEpisodes": 17,
+        "rating": 8.8,
+        "overview": "After a global pandemic destroys civilization, a hardened survivor takes charge of a 14-year-old girl who may be humanity's last hope.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/kbXJOaAXnlZeSMr5y7JMGEBTQ.jpg",
+        "directors": [],
+        "creators": ["Craig Mazin", "Neil Druckmann"],
+        "cast": [
+          {"name": "Pedro Pascal", "character": "Joel Miller", "photoUrl": null},
+          {"name": "Bella Ramsey", "character": "Ellie Williams", "photoUrl": null},
+          {"name": "Gabriel Luna", "character": "Tommy Miller", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"},
+          {"contentItemId": "genre-action", "name": "Action", "slug": "action"},
+          {"contentItemId": "genre-adventure", "name": "Adventure", "slug": "adventure"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Season 1 Trailer", "url": "https://www.youtube.com/watch?v=uLtkt8BonwM", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-blutv", "name": "BluTV", "slug": "blutv", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/BluTV_logo.svg"}, "watchUrl": "https://www.blutv.com/dizi/the-last-of-us", "availableFrom": null, "availableUntil": null},
+          {"provider": {"contentItemId": "provider-amazon", "name": "Amazon Prime Video", "slug": "amazon-prime-video", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg"}, "watchUrl": "https://www.amazon.com/dp/B0BX4WMSQJ", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "movie-oppenheimer-012",
+      "contentType": "Movie",
+      "displayText": "Oppenheimer",
+      "moviePart": {
+        "originalTitle": "Oppenheimer",
+        "releaseYear": 2023,
+        "runtime": 180,
+        "numberOfSeasons": null,
+        "numberOfEpisodes": null,
+        "rating": 8.4,
+        "overview": "The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/fm6KqXpk3M2HVveHwCrBSSBaO0V.jpg",
+        "directors": ["Christopher Nolan"],
+        "creators": null,
+        "cast": [
+          {"name": "Cillian Murphy", "character": "J. Robert Oppenheimer", "photoUrl": null},
+          {"name": "Emily Blunt", "character": "Kitty Oppenheimer", "photoUrl": null},
+          {"name": "Robert Downey Jr.", "character": "Lewis Strauss", "photoUrl": null},
+          {"name": "Matt Damon", "character": "Leslie Groves", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"},
+          {"contentItemId": "genre-history", "name": "History", "slug": "history"},
+          {"contentItemId": "genre-thriller", "name": "Thriller", "slug": "thriller"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=uYPbbksJxIg", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-amazon", "name": "Amazon Prime Video", "slug": "amazon-prime-video", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg"}, "watchUrl": "https://www.amazon.com/dp/B0CG2HBKH5", "availableFrom": null, "availableUntil": null},
+          {"provider": {"contentItemId": "provider-apple", "name": "Apple TV+", "slug": "apple-tv-plus", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Apple_TV_Plus_Logo.svg"}, "watchUrl": "https://tv.apple.com/movie/oppenheimer", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "series-severance-013",
+      "contentType": "Series",
+      "displayText": "Severance",
+      "moviePart": {
+        "originalTitle": "Severance",
+        "releaseYear": 2022,
+        "runtime": null,
+        "numberOfSeasons": 2,
+        "numberOfEpisodes": 19,
+        "rating": 8.7,
+        "overview": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/pBp2i88g3I5MdA5JLQkRjcRU2On.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/7OcRrcfGwVEqnQ0LOHR0P2k5kSg.jpg",
+        "directors": [],
+        "creators": ["Dan Erickson"],
+        "cast": [
+          {"name": "Adam Scott", "character": "Mark Scout", "photoUrl": null},
+          {"name": "Zach Cherry", "character": "Dylan George", "photoUrl": null},
+          {"name": "Britt Lower", "character": "Helly Riggs", "photoUrl": null},
+          {"name": "Patricia Arquette", "character": "Harmony Cobel", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-scifi", "name": "Sci-Fi", "slug": "sci-fi"},
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"},
+          {"contentItemId": "genre-thriller", "name": "Thriller", "slug": "thriller"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=xEQP4VVuyrY", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-apple", "name": "Apple TV+", "slug": "apple-tv-plus", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Apple_TV_Plus_Logo.svg"}, "watchUrl": "https://tv.apple.com/show/severance", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "series-shogun-014",
+      "contentType": "Series",
+      "displayText": "Shogun",
+      "moviePart": {
+        "originalTitle": "将軍",
+        "releaseYear": 2024,
+        "runtime": null,
+        "numberOfSeasons": 1,
+        "numberOfEpisodes": 10,
+        "rating": 8.7,
+        "overview": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/xi2xwVGGRHxiNr6cgh0VWt1M0hF.jpg",
+        "directors": [],
+        "creators": ["Rachel Kondo", "Justin Marks"],
+        "cast": [
+          {"name": "Hiroyuki Sanada", "character": "Lord Yoshii Toranaga", "photoUrl": null},
+          {"name": "Cosmo Jarvis", "character": "John Blackthorne", "photoUrl": null},
+          {"name": "Anna Sawai", "character": "Lady Mariko", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"},
+          {"contentItemId": "genre-history", "name": "History", "slug": "history"},
+          {"contentItemId": "genre-adventure", "name": "Adventure", "slug": "adventure"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=nRuP5v42ric", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-disney", "name": "Disney+", "slug": "disneyplus", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg"}, "watchUrl": "https://www.disneyplus.com/series/shogun", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "movie-spiritedaway-015",
+      "contentType": "Movie",
+      "displayText": "Spirited Away",
+      "moviePart": {
+        "originalTitle": "千と千尋の神隠し",
+        "releaseYear": 2001,
+        "runtime": 125,
+        "numberOfSeasons": null,
+        "numberOfEpisodes": null,
+        "rating": 8.6,
+        "overview": "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches, and spirits, where humans are changed into beasts.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/Ab8mkHmkYADjU7wQiOkia9BzGvS.jpg",
+        "directors": ["Hayao Miyazaki"],
+        "creators": null,
+        "cast": [
+          {"name": "Rumi Hiiragi", "character": "Chihiro (voice)", "photoUrl": null},
+          {"name": "Miyu Irino", "character": "Haku (voice)", "photoUrl": null},
+          {"name": "Mari Natsuki", "character": "Yubaba (voice)", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-animation", "name": "Animation", "slug": "animation"},
+          {"contentItemId": "genre-fantasy", "name": "Fantasy", "slug": "fantasy"},
+          {"contentItemId": "genre-adventure", "name": "Adventure", "slug": "adventure"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=ByXuk9QqQkk", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-netflix", "name": "Netflix", "slug": "netflix", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"}, "watchUrl": "https://www.netflix.com/title/60023642", "availableFrom": null, "availableUntil": null},
+          {"provider": {"contentItemId": "provider-mubi", "name": "MUBI", "slug": "mubi", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/MUBI_2020.svg"}, "watchUrl": "https://mubi.com/films/spirited-away", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "movie-whiplash-016",
+      "contentType": "Movie",
+      "displayText": "Whiplash",
+      "moviePart": {
+        "originalTitle": "Whiplash",
+        "releaseYear": 2014,
+        "runtime": 107,
+        "numberOfSeasons": null,
+        "numberOfEpisodes": null,
+        "rating": 8.5,
+        "overview": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/6bbZ6XlDuatGkfhrgtLVLCxU9gM.jpg",
+        "directors": ["Damien Chazelle"],
+        "creators": null,
+        "cast": [
+          {"name": "Miles Teller", "character": "Andrew Neiman", "photoUrl": null},
+          {"name": "J.K. Simmons", "character": "Terence Fletcher", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"},
+          {"contentItemId": "genre-music", "name": "Music", "slug": "music"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=7d_jQycdQGo", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-netflix", "name": "Netflix", "slug": "netflix", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"}, "watchUrl": "https://www.netflix.com/title/80021867", "availableFrom": null, "availableUntil": null},
+          {"provider": {"contentItemId": "provider-mubi", "name": "MUBI", "slug": "mubi", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/MUBI_2020.svg"}, "watchUrl": "https://mubi.com/films/whiplash-2014", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    },
+    {
+      "contentItemId": "series-blackmirror-017",
+      "contentType": "Series",
+      "displayText": "Black Mirror",
+      "moviePart": {
+        "originalTitle": "Black Mirror",
+        "releaseYear": 2011,
+        "runtime": null,
+        "numberOfSeasons": 6,
+        "numberOfEpisodes": 27,
+        "rating": 8.8,
+        "overview": "Over the last ten years, technology has transformed almost every aspect of our lives before we've had time to stop and question it. In every home, on every desk, in every palm — a plasma screen, a monitor, a smartphone — a black mirror of our 21st Century existence.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/7PRddO7z7mcPi21nMbDjM4eJFpN.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/dj7xDbmV3ptFwJ0cMqf3q5oVyEi.jpg",
+        "directors": [],
+        "creators": ["Charlie Brooker"],
+        "cast": [
+          {"name": "Daniel Kaluuya", "character": "Bing (Fifteen Million Merits)", "photoUrl": null},
+          {"name": "Bryce Dallas Howard", "character": "Lacie (Nosedive)", "photoUrl": null},
+          {"name": "Jon Hamm", "character": "Matt (White Christmas)", "photoUrl": null}
+        ],
+        "genres": [
+          {"contentItemId": "genre-scifi", "name": "Sci-Fi", "slug": "sci-fi"},
+          {"contentItemId": "genre-drama", "name": "Drama", "slug": "drama"},
+          {"contentItemId": "genre-thriller", "name": "Thriller", "slug": "thriller"}
+        ]
+      },
+      "trailerPart": {
+        "trailers": [
+          {"title": "Official Trailer", "url": "https://www.youtube.com/watch?v=jDiYGjp5iFg", "thumbnailUrl": null, "type": "Trailer"}
+        ]
+      },
+      "streamingAvailabilityPart": {
+        "availability": [
+          {"provider": {"contentItemId": "provider-netflix", "name": "Netflix", "slug": "netflix", "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"}, "watchUrl": "https://www.netflix.com/title/70264888", "availableFrom": null, "availableUntil": null}
+        ]
+      }
+    }
+  ],
+  "totalCount": 17,
+  "page": 1,
+  "pageSize": 20
+}

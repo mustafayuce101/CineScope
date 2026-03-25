@@ -1,0 +1,74 @@
+@model OrchardCore.CineScope.ViewModels.MoviePartViewModel
+
+<div class="mb-3">
+    <label asp-for="TitleType" class="form-label">Title Type</label>
+    <select asp-for="TitleType" class="form-select">
+        <option value="Movie">Movie</option>
+        <option value="Series">Series</option>
+    </select>
+</div>
+
+<div class="mb-3">
+    <label asp-for="OriginalTitle" class="form-label">Original Title</label>
+    <input asp-for="OriginalTitle" class="form-control" />
+</div>
+
+<div class="row">
+    <div class="col-md-3 mb-3">
+        <label asp-for="ReleaseYear" class="form-label">Release Year</label>
+        <input asp-for="ReleaseYear" type="number" class="form-control" />
+    </div>
+    <div class="col-md-3 mb-3">
+        <label asp-for="Runtime" class="form-label">Runtime (min)</label>
+        <input asp-for="Runtime" type="number" class="form-control" placeholder="For movies" />
+    </div>
+    <div class="col-md-3 mb-3">
+        <label asp-for="NumberOfSeasons" class="form-label">Seasons</label>
+        <input asp-for="NumberOfSeasons" type="number" class="form-control" placeholder="For series" />
+    </div>
+    <div class="col-md-3 mb-3">
+        <label asp-for="NumberOfEpisodes" class="form-label">Episodes</label>
+        <input asp-for="NumberOfEpisodes" type="number" class="form-control" placeholder="For series" />
+    </div>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Rating" class="form-label">Rating (0-10)</label>
+    <input asp-for="Rating" type="number" step="0.1" min="0" max="10" class="form-control" />
+</div>
+
+<div class="mb-3">
+    <label asp-for="Overview" class="form-label">Overview</label>
+    <textarea asp-for="Overview" class="form-control" rows="4"></textarea>
+</div>
+
+<div class="row">
+    <div class="col-md-6 mb-3">
+        <label asp-for="PosterUrl" class="form-label">Poster URL</label>
+        <input asp-for="PosterUrl" class="form-control" />
+    </div>
+    <div class="col-md-6 mb-3">
+        <label asp-for="BackdropUrl" class="form-label">Backdrop URL</label>
+        <input asp-for="BackdropUrl" class="form-control" />
+    </div>
+</div>
+
+<div class="mb-3">
+    <label asp-for="DirectorsJson" class="form-label">Directors (JSON array)</label>
+    <input asp-for="DirectorsJson" class="form-control" placeholder='["Name1", "Name2"]' />
+</div>
+
+<div class="mb-3">
+    <label asp-for="CreatorsJson" class="form-label">Creators (JSON array, for series)</label>
+    <input asp-for="CreatorsJson" class="form-control" placeholder='["Name1", "Name2"]' />
+</div>
+
+<div class="mb-3">
+    <label asp-for="CastJson" class="form-label">Cast (JSON array)</label>
+    <textarea asp-for="CastJson" class="form-control" rows="3" placeholder='[{"Name":"...","Character":"...","PhotoUrl":"..."}]'></textarea>
+</div>
+
+<div class="mb-3">
+    <label asp-for="GenresJson" class="form-label">Genres (JSON array)</label>
+    <textarea asp-for="GenresJson" class="form-control" rows="2" placeholder='[{"ContentItemId":"...","Name":"...","Slug":"..."}]'></textarea>
+</div>
